@@ -79,4 +79,4 @@ public static int[][] transpuesta(int[][] A) {
     }
 ```
 
-[Volver a Home](Home)  |  [Continuar a Teoremas](Teoremas)
+[Volver a Home](1_Home)  |  [Continuar a Teoremas](6_Teoremas)

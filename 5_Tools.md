@@ -80,6 +80,16 @@ public static int[][] transpuesta(int[][] A) {
 ```
 
 ---
-## Metodo adjunta
+## **Metodo adjunta**
+Calcula la matriz adjunta (transpuesta de la matriz cofactores)
+``` Java
+ // calcula matriz adjunta (transpuesta de la matriz de cofactores)
+    public static int[][] adjunta(int[][] matriz) {
+        //aqui se usa metodo transpuesta de Tools
+        return Tools.transpuesta(cofactores(matriz));
+    }
+```
+
+---
 
 [Volver a Home](1_Home)  |  [Continuar a Teoremas](6_Teoremas)

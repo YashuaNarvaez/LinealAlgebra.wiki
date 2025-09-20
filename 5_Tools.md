@@ -79,4 +79,7 @@ public static int[][] transpuesta(int[][] A) {
     }
 ```
 
+---
+## Metodo adjunta
+
 [Volver a Home](1_Home)  |  [Continuar a Teoremas](6_Teoremas)

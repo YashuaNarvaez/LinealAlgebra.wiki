@@ -17,4 +17,4 @@ Los diagramas son representaciones visuales de ideas, procesos o conceptos, usan
 
 ---
 
-[Volver a Home](Home)  |  [Continuar a Tools](Tools)
+[Volver a Home](1_Home)  |  [Continuar a Tools](5_Tools)

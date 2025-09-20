@@ -270,15 +270,16 @@ public class Teorema34 extends Teoremas {
 ---
 
 ### 5. Teorema 3.5
-Si B se obtiene a partir de A multiplicando una fila (columna) de A por un número real c, entonces det(B) = c det(A).
-
-``` Java
-import java.util.InputMismatchException;
-import java.util.Scanner;
 public class Teorema35 extends Teoremas {
 
+    Scanner sc = new Scanner(System.in);
     private int fila;
     private int escalar;
+
+    /**
+     * Constructor para inicializar el teorema 3.5
+     * @param matriz matriz cuadrada
+     */
 
     public Teorema35(int[][] matriz) {
         super(matriz); // Llama al constructor de la clase padre
@@ -289,6 +290,8 @@ public class Teorema35 extends Teoremas {
     private void solicitarFila() {
         Scanner sc = new Scanner(System.in);
         int n = matriz.length;
+        System.out.println("Bienvenido al Teorema 3.5!");
+        System.out.println("El Teorema 3.5 establece que si se multiplica una fila o columna de una matriz cuadrada por un numero real , el determinante de la nueva matriz sera igual al determinante original multiplicaada por el mismo numero real.");
         while (true) {
             try {
                 System.out.print("Ingrese la fila a multiplicar (1 a " + n + "): ");
@@ -304,7 +307,7 @@ public class Teorema35 extends Teoremas {
             }
         }
     }
-
+    
     private void solicitarEscalar() {
         Scanner sc = new Scanner(System.in);
         while (true) {
@@ -319,6 +322,7 @@ public class Teorema35 extends Teoremas {
         }
     }
 
+  
     @Override
     public void aplicar() {
         int n = matriz.length;
@@ -339,9 +343,13 @@ public class Teorema35 extends Teoremas {
         // Mostrar resultados
         System.out.println("Matriz original:");
         Tools.mostrarMatriz(matriz);
+        System.out.println("(Presiona Enter para continuar)");
+        sc.nextLine();
 
         System.out.println("\nMatriz con la fila " + (fila + 1) + " multiplicada por " + escalar + ":");
         Tools.mostrarMatriz(copia);
+        System.out.println("(Presiona Enter para continuar)");
+        sc.nextLine();
 
         // Determinantes
         int detOriginal = Tools.determinante(matriz);
@@ -364,11 +372,6 @@ public class Teorema37 extends Teoremas {
         super(matriz);
     }
 
-    /**
-     * Aplica la comprobación del Teorema 3.7 sobre la matriz proporcionada
-     * en la clase padre (this.matriz). Imprime la matriz, el producto diagonal,
-     * el determinante (calculado por Tools.determinante) y verifica la igualdad.
-     */
     @Override
     public void aplicar() {
         int n = matriz.length;

@@ -28,4 +28,4 @@ La estructura del GitHub esta organizada en torno a una branch principal llamada
 
 ---
 
-[Volver a Home](Home)  |  [Continuar a Diagramas](Diagramas)
+[Volver a Home](1_Home)  |  [Continuar a Diagramas](4_Diagramas)

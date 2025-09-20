@@ -3,7 +3,7 @@
 La clase **Tools** contiene métodos matemáticos útiles para trabajar con matrices cuadradas en Java. Incluye funciones para calcular propiedades y operaciones sobre matrices.
 
 ---
-## **Método determinante**
+## **1. Método determinante**
 Calcula el determinante de una matriz cuadrada de forma recursiva, utilizando el método de cofactores (expansión por la primera fila).
 ``` Java 
 public static int determinante(int[][] A) {
@@ -48,7 +48,7 @@ public static void Transversal(int[][] matriz) {
 
 ---
 
-## **Metodo mostrarMatriz**
+## **2. Metodo mostrarMatriz**
 Muestra una matriz en formato de tabla.
 ``` Java
 public static void mostrarMatriz(int[][] matriz) {
@@ -64,7 +64,7 @@ public static void mostrarMatriz(int[][] matriz) {
 
 ---
 
-## **Metodo transpuesta**
+## **3. Metodo transpuesta**
 Calcula la transpuesta de una matriz cuadrada. La transpuesta se obtiene intercambiando filas por columnas.
 ``` Java
 public static int[][] transpuesta(int[][] A) {
@@ -80,7 +80,7 @@ public static int[][] transpuesta(int[][] A) {
 ```
 
 ---
-## **Metodo adjunta**
+## **4. Metodo adjunta**
 Calcula la matriz adjunta (transpuesta de la matriz cofactores)
 ``` Java
  // calcula matriz adjunta (transpuesta de la matriz de cofactores)

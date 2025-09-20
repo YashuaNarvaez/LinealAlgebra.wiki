@@ -34,7 +34,7 @@ public static int determinante(int[][] A) {
 
 ---
 
-## **Metodo transversal**
+## **2. Metodo transversal**
 Imprime la diagonal transversal (o secundaria) de una matriz cuadrada. La diagonal transversal va desde la esquina superior derecha hasta la esquina inferior izquierda.
 ``` Java
 public static void Transversal(int[][] matriz) {
@@ -48,7 +48,7 @@ public static void Transversal(int[][] matriz) {
 
 ---
 
-## **2. Metodo mostrarMatriz**
+## **3. Metodo mostrarMatriz**
 Muestra una matriz en formato de tabla.
 ``` Java
 public static void mostrarMatriz(int[][] matriz) {
@@ -64,7 +64,7 @@ public static void mostrarMatriz(int[][] matriz) {
 
 ---
 
-## **3. Metodo transpuesta**
+## **4. Metodo transpuesta**
 Calcula la transpuesta de una matriz cuadrada. La transpuesta se obtiene intercambiando filas por columnas.
 ``` Java
 public static int[][] transpuesta(int[][] A) {
@@ -80,7 +80,7 @@ public static int[][] transpuesta(int[][] A) {
 ```
 
 ---
-## **4. Metodo adjunta**
+## **5. Metodo adjunta**
 Calcula la matriz adjunta (transpuesta de la matriz cofactores)
 ``` Java
  // calcula matriz adjunta (transpuesta de la matriz de cofactores)

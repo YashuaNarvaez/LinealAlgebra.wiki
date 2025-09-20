@@ -126,4 +126,4 @@ public abstract class Teoremas {
 }
 ```
 
-[Volver a Home](Home)
+[Volver a Home](1_Home)

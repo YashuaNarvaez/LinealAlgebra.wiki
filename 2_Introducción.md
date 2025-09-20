@@ -6,7 +6,7 @@ Este proyecto tiene como objetivo implementar y demostrar distintos teoremas de 
 
 ## **Características principales**
 
-- Implementación de teoremas clásicos de Álgebra Lineal.
+- Implementación de teoremas clásicos de **Álgebra Lineal.**
 - Uso de herencia y polimorfismo para organizar los teoremas en clases.
 - Métodos para el cálculo de determinantes, operaciones con matrices y validación de propiedades.
 - Código comentado y documentado con JavaDoc para facilitar el aprendizaje.
@@ -14,4 +14,4 @@ Este proyecto tiene como objetivo implementar y demostrar distintos teoremas de 
 
 ---
 
-[Volver a Home](Home)  |  [Continuar a Estructura](Estructura)
+[Volver a Home](1_Home)  |  [Continuar a Estructura](3_Estructura)

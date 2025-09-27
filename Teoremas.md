@@ -443,4 +443,4 @@ public class Teorema37 extends Teoremas {
 
 ---
 
-[Volver a Home](1_Home)  |  [Continuar a Extra](7_Extra)
+[Volver a Home](Home)  |  [Continuar a Extra](Extra)

@@ -14,4 +14,4 @@ Este proyecto tiene como objetivo implementar y demostrar distintos teoremas de 
 
 ---
 
-[Volver a Home](1_Home)  |  [Continuar a Estructura](3_Estructura)
+[Volver a Home](Home)  |  [Continuar a Estructura](Estructura)

@@ -92,4 +92,4 @@ Calcula la matriz adjunta (transpuesta de la matriz cofactores)
 
 ---
 
-[Volver a Home](1_Home)  |  [Continuar a Teoremas](6_Teoremas)
+[Volver a Home](Home)  |  [Continuar a Teoremas](Teoremas)
